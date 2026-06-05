@@ -5,8 +5,9 @@ Run the following MATLAB file for testing 3D CS Wave with the proposed joint com
 
 Run_B0SENSE_recon.m
 
--Warning: Please run this script/dataset with RAM min. 450G-500G.
--Otherwise, you may have to optimize the CS implementation to be more memory efficient.
+-Warning: This script was tested with a compute node with RAM 1T, for proof-of-concept CS recon.
+-If your compute node does not support high RAM, you may have to optimize the CS implementation to be more memory efficient, or check the other examples first.
+
 -In the current implementation, the entire composite readout encoding matrix is explicitly written, which is not memory efficient.
 -Such readout encoding matrix can be stored as a much smaller matrix spanning only one readout wave modulation period, and reused during reconstruction.
 -However, this script only serves as a basic demo. The joint compression technique should universally benefit different CS implementations.

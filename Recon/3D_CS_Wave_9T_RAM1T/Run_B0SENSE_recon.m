@@ -31,8 +31,8 @@ addpath(genpath('./'))
 %% Load data and parameters
 
 fprintf('\n');
-disp('Warning: Please run this script/dataset with available RAM min. 450G-500G.')
-disp('Otherwise, you may have to optimize the CS implementation to be more memory efficient.')
+disp('Warning: This script was tested with a compute node with RAM 1T, for proof-of-concept CS recon.')
+disp('If your compute node does not support high RAM, you may have to optimize the CS implementation to be more memory efficient, or check the other examples first.')
 fprintf('\n');
 
 disp('Data loading, may take some time......')
